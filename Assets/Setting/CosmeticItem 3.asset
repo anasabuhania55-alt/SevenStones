@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efa251913114e804cb2490d3717091ad, type: 3}
+  m_Name: CosmeticItem 3
+  m_EditorClassIdentifier: Assembly-CSharp::CosmeticItemData
+  itemId: Character3
+  itemName: Nova
+  price: 100
+  isFree: 0
+  skinPrefab: {fileID: 2547658430901413967, guid: ff000595aaeba60428281cff391211d7, type: 3}
+  previewTexture: {fileID: 2800000, guid: 2b777a9499b87d248be19b7e59f2d2d6, type: 3}

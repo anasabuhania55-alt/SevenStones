@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: efa251913114e804cb2490d3717091ad, type: 3}
+  m_Name: CosmeticItem
+  m_EditorClassIdentifier: Assembly-CSharp::CosmeticItemData
+  itemId: Character
+  itemName: Poppy
+  price: 0
+  isFree: 1
+  skinPrefab: {fileID: 4150058337238677208, guid: b6966ffcb00623c478d739f6300077bb, type: 3}
+  previewTexture: {fileID: 2800000, guid: fba2644a21e1eda4582b074d038eb987, type: 3}
